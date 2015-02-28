@@ -1,7 +1,11 @@
 Welcome to the racing wiki!
 
-- [ ] a task list item
-- [ ] list syntax required
-- [ ] normal **formatting**, @mentions, #1234 refs
-- [ ] incomplete
-- [x] completed
+
+Our to do list
+
+- [ ] powerups
+- [ ] projectiles
+- [ ] driving tuning/ add horizontal friction
+- [ ] sound fx
+
+
