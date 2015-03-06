@@ -3,9 +3,12 @@ Welcome to the racing wiki!
 
 Our to do list
 
-- [ ] powerups
-- [ ] projectiles
+- [ x] powerups
+- [ x] projectiles
 - [ ] driving tuning/ add horizontal friction
 - [ ] sound fx
+- [ ] collisions
+- [ ] placing working for multiple AI
+- [ ] rendering text
 
 
