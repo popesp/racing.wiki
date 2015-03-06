@@ -10,5 +10,6 @@ Our to do list
 - [ ] collisions
 - [ ] placing working for multiple AI
 - [ ] rendering text
+- [ ] attach pickups to car
 
 
