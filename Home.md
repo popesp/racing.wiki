@@ -5,6 +5,7 @@ Our to do list
 
 - [x] powerups
 - [x] projectiles
+- [x] mines
 - [ ] driving tuning/ add horizontal friction
 - [ ] sound fx
 - [ ] collisions
