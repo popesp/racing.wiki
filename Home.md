@@ -7,10 +7,10 @@ Our to do list
 - [x] projectiles
 - [x] mines
 - [ ] driving tuning/ add horizontal friction
-- [ ] sound fx
-- [ ] collisions
+- [x] sound fx
+- [x] collisions
 - [ ] placing working for multiple AI
 - [ ] rendering text
-- [ ] attach pickups to car
+- [x] attach pickups to car
 
 
