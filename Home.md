@@ -7,17 +7,21 @@ TRACK:
 - [ ] UV coords for track
 - [ ] Startline
 - [ ] Drawing Spline points
+
 POWERUPS:
 - [x] powerups
 - [x] projectiles
 - [x] mines
 - [x] attach pickups to car
 - [ ] Combo powerups
+
 GAMEPLAY:
 - [x] collisions
 - [ ] Startup
 - [ ] placing working for multiple AI
 - [ ] Messing with camera to make feel faster
+- [ ] Display Wrong way 
+
 ART/SOUND:
 - [ ] Skybox Seams
 - [ ] sound fx
