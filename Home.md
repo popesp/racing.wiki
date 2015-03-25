@@ -25,7 +25,7 @@ GAMEPLAY:
 ART/SOUND:
 - [ ] Skybox Seams
 - [ ] sound fx
-- [ ] rendering text
+- [x] rendering text
 - [ ] start countdown
 - [ ] Scifi Screen - Scifi projectiles
 - [ ] Menus: Start - Loading - pause -
