@@ -18,7 +18,7 @@ POWERUPS:
 GAMEPLAY:
 - [x] collisions
 - [ ] Startup
-- [ ] placing working for multiple AI
+- [x] placing working for multiple AI
 - [ ] Messing with camera to make feel faster
 - [ ] Display Wrong way 
 
@@ -26,7 +26,7 @@ ART/SOUND:
 - [ ] Skybox Seams
 - [ ] sound fx
 - [x] rendering text
-- [ ] start countdown
+- [x] start countdown
 - [ ] Scifi Screen - Scifi projectiles
 - [ ] Menus: Start - Loading - pause -
 - [ ] Lighting
