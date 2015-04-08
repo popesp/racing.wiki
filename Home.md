@@ -4,8 +4,9 @@ Welcome to the racing wiki!
 Our to do list
 BUGS:
 - [ ] if you end a race and go to mainmenu it doesn't reset
-- [ ] Change to finish on final lap instead of lap before
+- [x] Change to finish on final lap instead of lap before
 - [ ] Transparency
+
 TRACK:
 - [ ] Bigger track
 - [ ] UV coords for track
@@ -19,7 +20,7 @@ POWERUPS:
 - [x] attach pickups to car
 - [x] Combo powerups
 - [ ] UBER destroys mines/ignores missiles
-- [ ] Turrets float away away away
+- [x] Turrets float away away away
 GAMEPLAY:
 - [x] collisions
 - [x] Startup
