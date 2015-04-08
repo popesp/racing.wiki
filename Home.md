@@ -21,6 +21,7 @@ POWERUPS:
 - [x] Combo powerups
 - [ ] UBER destroys mines/ignores missiles
 - [x] Turrets float away away away
+
 GAMEPLAY:
 - [x] collisions
 - [x] Startup
@@ -28,6 +29,7 @@ GAMEPLAY:
 - [ ] Messing with camera to make feel faster
 - [ ] Display Wrong way 
 - [ ] AI names? (scifi character names)
+
 ART/SOUND:
 - [ ] Minimap
 - [ ] Skybox Seams
