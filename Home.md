@@ -3,16 +3,13 @@ Welcome to the racing wiki!
 
 Our to do list
 BUGS:
-- [ ] if you end a race and go to mainmenu it doesn't reset
+- [x] if you end a race and go to mainmenu it doesn't reset
 - [x] Change to finish on final lap instead of lap before
-- [ ] Transparency
-
+- [x] Transparency
+- [ ] If you end a race - go to main menu and then change a setting the game crashes
 TRACK:
 - [ ] Bigger track
-- [ ] UV coords for track
 - [ ] Startline
-- [ ] Drawing Spline points
-
 POWERUPS:
 - [x] powerups
 - [x] projectiles
@@ -32,7 +29,7 @@ GAMEPLAY:
 
 ART/SOUND:
 - [ ] Minimap
-- [ ] Skybox Seams
+- [x] Skybox Seams
 - [x] rendering text
 - [x] start countdown
 - [ ] Scifi Screen 
