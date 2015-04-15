@@ -25,7 +25,7 @@ GAMEPLAY:
 - [x] placing working for multiple AI
 - [ ] Messing with camera to make feel faster
 - [ ] Display Wrong way 
-- [ ] AI names? (scifi character names)
+- [x] AI names? (scifi character names)
 
 ART/SOUND:
 - [ ] Minimap
