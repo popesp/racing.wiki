@@ -7,9 +7,11 @@ BUGS:
 - [x] Change to finish on final lap instead of lap before
 - [x] Transparency
 - [ ] If you end a race - go to main menu and then change a setting the game crashes
+
 TRACK:
 - [ ] Bigger track
 - [ ] Startline
+
 POWERUPS:
 - [x] powerups
 - [x] projectiles
