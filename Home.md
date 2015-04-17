@@ -10,7 +10,7 @@ BUGS:
 
 TRACK:
 - [ ] Bigger track
-- [ ] Startline
+- [x] Startline
 
 POWERUPS:
 - [x] powerups
@@ -30,8 +30,8 @@ GAMEPLAY:
 - [x] AI names? (scifi character names)
 
 ART/SOUND:
-- [ ] Minimap
-- [x] Skybox Seams
+- [x] Minimap
+- [ ] Skybox Seams
 - [x] rendering text
 - [x] start countdown
 - [x] Scifi Screen 
