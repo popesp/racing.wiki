@@ -26,7 +26,7 @@ GAMEPLAY:
 - [x] Startup
 - [x] placing working for multiple AI
 - [x] Messing with camera to make feel faster
-- [ ] Display Wrong way 
+- [x] Display Wrong way 
 - [x] AI names? (scifi character names)
 
 ART/SOUND:
