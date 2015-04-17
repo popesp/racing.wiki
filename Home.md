@@ -34,7 +34,7 @@ ART/SOUND:
 - [x] Skybox Seams
 - [x] rendering text
 - [x] start countdown
-- [ ] Scifi Screen 
+- [x] Scifi Screen 
 - [x] Scifi projectiles
 - [x] Menus: Start - 
 - [x] Loading 
