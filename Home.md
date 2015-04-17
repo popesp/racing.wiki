@@ -39,7 +39,7 @@ ART/SOUND:
 - [x] Menus: Start - 
 - [x] Loading 
 - [x] pause 
-- [n] Lighting/shadows
-- [n] Particles 
+- [ ] Lighting/shadows
+- [ ] Particles 
 - [x] Boost sound
 - [x] Add light on powerup/transparent screen for holoscreen effect
